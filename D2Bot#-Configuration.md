@@ -3,6 +3,8 @@ Sonic is a solo sorceress script. It starts from a completely fresh character an
 
 It will allow you to get a level 1 - ~80 sorceress in around 15 hours.
 
+[If you have problems running the application ensure you have at least .NET 4.5 installed](https://www.microsoft.com/en-au/download/details.aspx?id=30653)
+
 ## Things to be aware of:
 
 - Don't delete the `all` profile in `Setup Sonic` , this is used as the default profile configuration for profiles that don't have a specific sonic profile. If you accidentally delete it then be sure to re-add it.
